@@ -120,4 +120,4 @@ Type `EXIT` to close the program.
 Electronics and Communication Engineering Student  
 SDM College of Engineering and Technology, Dharwad
 
-[GitHub Profile](https://github.com/surabhivishwadnya-sys) · [LinkedIn](https://www.linkedin.com/in/surabhi-vishwadnya-4b8408380)
+[LinkedIn](https://www.linkedin.com/in/surabhi-vishwadnya-4b8408380)
