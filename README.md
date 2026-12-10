@@ -102,6 +102,17 @@ Type `EXIT` to close the program.
 - Heatmap coordinates and intensity values are randomly generated within predefined state boundaries. They are illustrative and do not represent verified crime locations.
 - Predictions should be treated as estimates, not actual future crime statistics.
 
+## 📸 Project Screenshots
+
+### Karnataka Crime Heatmap
+![Karnataka Heatmap](karnataka-heatmap.png)
+
+### Cybercrime Prediction Bar Graph
+![Karnataka Bar Graph](karnataka-bargraph.png)
+
+### Python Program Output
+![Program Output](program-output.png)
+
 ## 👩‍💻 Developed By
 
 **Surabhi R Vishwadnya**
