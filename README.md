@@ -126,4 +126,4 @@ SDM College of Engineering and Technology, Dharwad
 
 **Academic Project – Team Project**
 
-This project was undertaken as part of my academic curriculum at SDM College of Engineering and Technology, Dharwad, in collaboration with my team members.
+This project was developed as part of my academic curriculum at SDM College of Engineering and Technology, Dharwad, in collaboration with my team members.
