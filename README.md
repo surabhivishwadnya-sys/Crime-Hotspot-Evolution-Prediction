@@ -113,10 +113,11 @@ Type `EXIT` to close the program.
 ### Python Program Output
 ![Program Output](program-output.png)
 
-## 👩‍💻 Developed By
+## 👩‍💻 Developer
 
 **Surabhi R Vishwadnya**
 
-Electronics and Communication Engineering Student
+Electronics and Communication Engineering Student  
+SDM College of Engineering and Technology, Dharwad
 
-[GitHub Profile](https://github.com/surabhivishwadnya-sys) · [LinkedIn](https://www.linkedin.com/in/surabhi-vishwadnya/)
+[GitHub Profile](https://github.com/surabhivishwadnya-sys) · [LinkedIn](https://www.linkedin.com/in/surabhi-vishwadnya-4b8408380)
