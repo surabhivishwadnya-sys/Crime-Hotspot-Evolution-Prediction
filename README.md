@@ -121,3 +121,9 @@ Electronics and Communication Engineering Student
 SDM College of Engineering and Technology, Dharwad
 
 [LinkedIn](https://www.linkedin.com/in/surabhi-vishwadnya-4b8408380)
+
+---
+
+**Academic Project – Team Project**
+
+This project was undertaken as part of my academic curriculum at SDM College of Engineering and Technology, Dharwad, in collaboration with my team members.
